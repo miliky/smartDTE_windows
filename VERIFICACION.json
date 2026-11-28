@@ -1,19 +1,19 @@
 {
-  "applicationVersion": "4.1.7",
-  "distributionVersion": "4.1.7",
-  "build": "20261127-220546-864514",
-  "sourceCommit": "1a9d82b70bbeaa62497c23e6e8c719a3beaaf2ac",
-  "date": "2026-11-27",
-  "executableSha256": "3598286cef5fa9620237b60b920dd189454ace51f41927211f50bd29f5c57d2c",
+  "applicationVersion": "4.1.8",
+  "distributionVersion": "4.1.8",
+  "build": "20261128-114043-772975",
+  "sourceCommit": "28bc5239e2518aa07e4ee815d2ff25908b17dc6c",
+  "date": "2026-11-28",
+  "executableSha256": "2d7ddb33e84fb3b3fd6bbffdb698dc5a28a1f744bd7067c07d6084f652f70a3c",
   "format": "onedir",
   "upx": false,
   "installationCheckPassed": true,
-  "testsPassed": 515,
+  "testsPassed": 521,
   "testsSkipped": 0,
   "desktopSuiteEnabled": true,
   "userDatabaseOpened": false,
   "externalServicesOpened": false,
   "databaseAndNetworkFieldsScope": "Verificación de instalación en directorio aislado.",
   "manualEdition": "4.1.0",
-  "feature": "Corrección de nombres al guardar adjuntos y detalle de importación con facturas de consumidor pendientes de revisión."
+  "feature": "Desglose del IVA en la nota de remisión. El aviso muestra el estado y motivo del rechazo de Hacienda."
 }

@@ -2,7 +2,9 @@
 
 Facturación electrónica de El Salvador desde una PC: emisión y consulta de DTE, contactos, inventario, impresión, correo, compras, declaraciones y anexos.
 
-**smartDTE 4.1.7 · Windows de 64 bits**
+**smartDTE 4.1.8 · Windows de 64 bits**
+
+La nota de remisión desglosa el IVA de las ventas gravadas. Si Hacienda rechaza la nota, smartDTE muestra el estado y el motivo del rechazo.
 
 [**Descargar la carpeta completa**](https://github.com/miliky/smartDTE_windows/archive/refs/heads/main.zip) · [**Manual ilustrado de instalación, configuración y uso**](Manual-smartDTE-Windows.pdf)
 
