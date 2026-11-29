@@ -1,19 +1,19 @@
 {
-  "applicationVersion": "4.1.8",
-  "distributionVersion": "4.1.8",
-  "build": "20261128-114043-772975",
-  "sourceCommit": "28bc5239e2518aa07e4ee815d2ff25908b17dc6c",
-  "date": "2026-11-28",
-  "executableSha256": "2d7ddb33e84fb3b3fd6bbffdb698dc5a28a1f744bd7067c07d6084f652f70a3c",
+  "applicationVersion": "4.1.9",
+  "distributionVersion": "4.1.9",
+  "build": "20261129-094123-637519",
+  "sourceCommit": "d1a65a6419c0796d55f45ed283febf3bafc96fcf",
+  "date": "2026-11-29",
+  "executableSha256": "043c8a92536dba0a0afd34316adb3fec087deb1f6c52b4b661392455d6bb58b3",
   "format": "onedir",
   "upx": false,
   "installationCheckPassed": true,
-  "testsPassed": 521,
+  "testsPassed": 528,
   "testsSkipped": 0,
   "desktopSuiteEnabled": true,
   "userDatabaseOpened": false,
   "externalServicesOpened": false,
   "databaseAndNetworkFieldsScope": "Verificación de instalación en directorio aislado.",
   "manualEdition": "4.1.0",
-  "feature": "Desglose del IVA en la nota de remisión. El aviso muestra el estado y motivo del rechazo de Hacienda."
+  "feature": "FEXE admite líneas No Gravado en captura manual e importación de Excel y CSV. Los cargos se suman y los abonos se restan en el Total a Pagar."
 }
