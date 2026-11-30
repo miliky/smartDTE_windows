@@ -2,7 +2,9 @@
 
 Facturación electrónica de El Salvador desde una PC: emisión y consulta de DTE, contactos, inventario, impresión, correo, compras, declaraciones y anexos.
 
-**smartDTE 4.2.0 · Windows de 64 bits**
+**smartDTE 4.2.1 · Windows de 64 bits**
+
+Al elegir el municipio «Otro (Para extranjeros)», el desplegable de distrito muestra la misma opción y la guarda con el código 00 al seleccionarla.
 
 Los PDF de DTE emitidos en ambiente de pruebas muestran **DOCUMENTO DE PRUEBA – NO TIENE NINGUNA VALIDEZ**. La leyenda se basa en el ambiente indicado en el JSON, incluso cuando el punto de venta está configurado en producción.
 

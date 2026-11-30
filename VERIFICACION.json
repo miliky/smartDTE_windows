@@ -1,14 +1,14 @@
 {
-  "applicationVersion": "4.2.0",
-  "distributionVersion": "4.2.0",
-  "build": "20261129-203637-064043",
-  "sourceCommit": "d726311d36a4ebb74c6cddbfccd5ab76badd6c4e",
-  "date": "2026-11-29",
-  "executableSha256": "4aeb33eaf3c6b81ea4597901963765638e3ae201b2b93da9911e073ab4c835c3",
+  "applicationVersion": "4.2.1",
+  "distributionVersion": "4.2.1",
+  "build": "20261130-163826-764363",
+  "sourceCommit": "d4127f7a6622acd3d47e3e1bac95bf7e904e9cb5",
+  "date": "2026-11-30",
+  "executableSha256": "cedc284ebb10c0fd6e8299cd188d75010b72c3c4c0c477b49096c5ba7302029e",
   "format": "onedir",
   "upx": false,
   "installationCheckPassed": true,
-  "testsPassed": 531,
+  "testsPassed": 532,
   "testsSkipped": 0,
   "desktopSuiteEnabled": true,
   "desktopVerification": {
@@ -20,5 +20,5 @@
   "externalServicesOpened": false,
   "databaseAndNetworkFieldsScope": "Verificación de instalación en directorio aislado.",
   "manualEdition": "4.1.0",
-  "feature": "Los PDF muestran DOCUMENTO DE PRUEBA – NO TIENE NINGUNA VALIDEZ cuando el JSON del DTE indica ambiente 00, incluso con el punto de venta en producción."
+  "feature": "Al elegir el municipio «Otro (Para extranjeros)», el desplegable de distrito muestra la misma opción y la guarda con el código 00 al seleccionarla."
 }
