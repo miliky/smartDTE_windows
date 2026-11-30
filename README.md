@@ -2,9 +2,9 @@
 
 Facturación electrónica de El Salvador desde una PC: emisión y consulta de DTE, contactos, inventario, impresión, correo, compras, declaraciones y anexos.
 
-**smartDTE 4.1.9 · Windows de 64 bits**
+**smartDTE 4.2.0 · Windows de 64 bits**
 
-FEXE admite líneas No Gravado en captura manual e importación de Excel y CSV. Los cargos se suman y los abonos se restan en el Total a Pagar.
+Los PDF de DTE emitidos en ambiente de pruebas muestran **DOCUMENTO DE PRUEBA – NO TIENE NINGUNA VALIDEZ**. La leyenda se basa en el ambiente indicado en el JSON, incluso cuando el punto de venta está configurado en producción.
 
 [**Descargar la carpeta completa**](https://github.com/miliky/smartDTE_windows/archive/refs/heads/main.zip) · [**Manual ilustrado de instalación, configuración y uso**](Manual-smartDTE-Windows.pdf)
 

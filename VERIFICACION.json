@@ -1,19 +1,24 @@
 {
-  "applicationVersion": "4.1.9",
-  "distributionVersion": "4.1.9",
-  "build": "20261129-094123-637519",
-  "sourceCommit": "d1a65a6419c0796d55f45ed283febf3bafc96fcf",
+  "applicationVersion": "4.2.0",
+  "distributionVersion": "4.2.0",
+  "build": "20261129-203637-064043",
+  "sourceCommit": "d726311d36a4ebb74c6cddbfccd5ab76badd6c4e",
   "date": "2026-11-29",
-  "executableSha256": "043c8a92536dba0a0afd34316adb3fec087deb1f6c52b4b661392455d6bb58b3",
+  "executableSha256": "4aeb33eaf3c6b81ea4597901963765638e3ae201b2b93da9911e073ab4c835c3",
   "format": "onedir",
   "upx": false,
   "installationCheckPassed": true,
-  "testsPassed": 528,
+  "testsPassed": 531,
   "testsSkipped": 0,
   "desktopSuiteEnabled": true,
+  "desktopVerification": {
+    "testsRun": 89,
+    "additionalTestsPassed": 79,
+    "isolatedPerModule": true
+  },
   "userDatabaseOpened": false,
   "externalServicesOpened": false,
   "databaseAndNetworkFieldsScope": "Verificación de instalación en directorio aislado.",
   "manualEdition": "4.1.0",
-  "feature": "FEXE admite líneas No Gravado en captura manual e importación de Excel y CSV. Los cargos se suman y los abonos se restan en el Total a Pagar."
+  "feature": "Los PDF muestran DOCUMENTO DE PRUEBA – NO TIENE NINGUNA VALIDEZ cuando el JSON del DTE indica ambiente 00, incluso con el punto de venta en producción."
 }
