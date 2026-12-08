@@ -618,39 +618,39 @@
     },
     "0901": {
       "name": "CINQUERA",
-      "municipality": "0910"
+      "municipality": "0911"
     },
     "0902": {
       "name": "GUACOTECTI",
-      "municipality": "0911"
+      "municipality": "0910"
     },
     "0903": {
       "name": "ILOBASCO",
-      "municipality": "0910"
+      "municipality": "0911"
     },
     "0904": {
       "name": "JUTIAPA",
-      "municipality": "0910"
+      "municipality": "0911"
     },
     "0905": {
       "name": "SAN ISIDRO",
-      "municipality": "0911"
+      "municipality": "0910"
     },
     "0906": {
       "name": "SENSUNTEPEQUE",
-      "municipality": "0911"
+      "municipality": "0910"
     },
     "0907": {
       "name": "TEJUTEPEQUE",
-      "municipality": "0910"
+      "municipality": "0911"
     },
     "0908": {
       "name": "VICTORIA",
-      "municipality": "0911"
+      "municipality": "0910"
     },
     "0909": {
       "name": "DOLORES",
-      "municipality": "0911"
+      "municipality": "0910"
     },
     "1001": {
       "name": "APASTEPEQUE",
@@ -1056,8 +1056,8 @@
   "export_regimes": {
     "1000.000": "Exportación Definitiva, Régimen Común",
     "1040.000": "Exportación Definitiva Sustitución de Mercancías, Régimen Común",
-    "1041.020": "Exportación Definitiva Proveniente de Franquicia Provisional, exento de DAI",
-    "1041.021": "Exportación Definitiva Proveniente de Franquicia Provisional, exento de DAI e IVA",
+    "1041.020": "Exportación Definitiva Proveniente de Franquicia Provisional, Franq. Presidenciales exento de DAI",
+    "1041.021": "Exportación Definitiva Proveniente de Franquicia Provisional, Franq. Presidenciales exento de DAI e IVA",
     "1048.025": "Exportación Definitiva Proveniente de Franquicia Definitiva, Maquinaria y Equipo LZF, DPA",
     "1048.031": "Exportación Definitiva Proveniente de Franquicia Definitiva, Distribución Internacional",
     "1048.032": "Exportación Definitiva Proveniente de Franquicia Definitiva, Operaciones Internacionales de Logística",

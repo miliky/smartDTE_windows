@@ -2,7 +2,11 @@
 
 Facturación electrónica de El Salvador desde una PC: emisión y consulta de DTE, contactos, inventario, impresión, correo, compras, declaraciones y anexos.
 
-**smartDTE 4.2.1 · Windows de 64 bits**
+**smartDTE 4.2.2 · Windows de 64 bits**
+
+En **Empresa y puntos de venta → Firma y licencia**, **Probar firma y conexión con MH** comprueba por separado el firmador y la autenticación de Hacienda en el ambiente configurado, sin emitir un DTE.
+
+El paquete actualiza los municipios de Cabañas, agrega el recinto fiscal 43 Z.F. INHDELVA y actualiza los catálogos de tributos, actividades, países, identificación, regímenes y formas de pago.
 
 Al elegir el municipio «Otro (Para extranjeros)», el desplegable de distrito muestra la misma opción y la guarda con el código 00 al seleccionarla.
 

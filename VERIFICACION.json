@@ -1,24 +1,32 @@
 {
-  "applicationVersion": "4.2.1",
-  "distributionVersion": "4.2.1",
-  "build": "20261130-163826-764363",
-  "sourceCommit": "d4127f7a6622acd3d47e3e1bac95bf7e904e9cb5",
-  "date": "2026-11-30",
-  "executableSha256": "cedc284ebb10c0fd6e8299cd188d75010b72c3c4c0c477b49096c5ba7302029e",
+  "applicationVersion": "4.2.2",
+  "distributionVersion": "4.2.2",
+  "build": "20261208-044045-183047",
+  "sourceCommit": "6c28f7dbac639adc3801db61501b26a88ac80bb0",
+  "date": "2026-12-08",
+  "executableSha256": "3c9d73c7bacf1158a52698016bd34b65753ab72a1ac83f8df4e2d6aeddfe1289",
+  "authenticodeStatus": "Valid",
   "format": "onedir",
   "upx": false,
   "installationCheckPassed": true,
-  "testsPassed": 532,
-  "testsSkipped": 0,
+  "testsPassed": 468,
+  "testsSkipped": 83,
   "desktopSuiteEnabled": true,
   "desktopVerification": {
-    "testsRun": 89,
-    "additionalTestsPassed": 79,
+    "testsRun": 93,
+    "testsPassed": 93,
+    "testsSkipped": 0,
     "isolatedPerModule": true
   },
   "userDatabaseOpened": false,
   "externalServicesOpened": false,
   "databaseAndNetworkFieldsScope": "Verificación de instalación en directorio aislado.",
   "manualEdition": "4.1.0",
-  "feature": "Al elegir el municipio «Otro (Para extranjeros)», el desplegable de distrito muestra la misma opción y la guarda con el código 00 al seleccionarla."
+  "feature": "Prueba de firma y autenticación con Hacienda, y actualización de los catálogos DTE.",
+  "signature": {
+    "subject": "CN=smartDTE Software",
+    "thumbprint": "FB3F690B98BB3B74B93BCF313F61A5188459C68B",
+    "timestamped": true,
+    "timestampIssuer": "CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1, O=\"DigiCert, Inc.\", C=US"
+  }
 }

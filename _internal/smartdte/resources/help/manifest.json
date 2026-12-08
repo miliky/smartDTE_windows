@@ -1,6 +1,6 @@
 {
   "edition": "2026.11.21",
-  "content_sha256": "1ec9473fa659df5b3c06682af15029af5a853d8a8d9a67a94e0ed36916c90b52",
+  "content_sha256": "09e2e241126120e6b3dadf44fedb77575236c95bad81186262b89e2fca3d85b7",
   "expected_pages": {
     "manual_administracion.pdf": 14,
     "manual_administracion_documental.pdf": 23
@@ -10,8 +10,8 @@
     "documents.png": "504496014a1b7a7fa13d90d0ffa24ff1b571cd96a9b3227e1d9fa8c33c242547",
     "events.png": "4d455610add767c453feea5f28defeafaac34a93d905a89c8454afc321dd1039",
     "isr.png": "441854fa221834e53c9e79a9fbe9352d8d5941d28cdc30a2b9c6978aa4e8e117",
-    "manual_administracion.pdf": "9a9929ed6a5043aa9d57ade6ec9b0da67825adaae936bedac8f9207b023e6024",
-    "manual_administracion_documental.pdf": "b81c0ef9344d1779e3447942dd1c3674a724e08b5c7f1ec563c3b56e1c0f7128",
+    "manual_administracion.pdf": "6ef8058652de4429c570791962d2dea7be781301270554f753598c3c4912505c",
+    "manual_administracion_documental.pdf": "ddac7ed5bc0a0dc235a8d2d409130ea528499252e4ad6fbba501c12ed9e9d2be",
     "permissions.png": "09fde61f5053f793f02ee8c3a8ed7db196e3cb245597a97223efc731795d8955",
     "receiver.png": "02d619f94855b4048f8997a15841f9f5e30803e209a816a713d2145e056aec78",
     "receiver_capture.png": "2ab71d8d48b8f6be56d9433d9828c197d3380068631796a9431c48c2d2753c15",
