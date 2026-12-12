@@ -2,7 +2,11 @@
 
 Facturación electrónica de El Salvador desde una PC: emisión y consulta de DTE, contactos, inventario, impresión, correo, compras, declaraciones y anexos.
 
-**smartDTE 4.2.2 · Windows de 64 bits**
+**smartDTE 4.2.3 · Windows de 64 bits**
+
+Los nueve formularios de facturación incluyen **Fecha de emisión**. Al abrir un documento nuevo aparece la fecha actual de El Salvador. Pulse la fecha o el icono de calendario para elegir el día de la operación. **Hoy** recupera la fecha actual.
+
+Al pulsar **Enviar a DGII**, si eligió otra fecha, revise el día y el período tributario. Puede confirmar la emisión normal o en contingencia. Si cancela, conservará lo ingresado sin consumir un correlativo. La hora se registra automáticamente al confirmar. El envío posterior de un DTE firmado en contingencia conserva la fecha elegida.
 
 En **Empresa y puntos de venta → Firma y licencia**, **Probar firma y conexión con MH** comprueba por separado el firmador y la autenticación de Hacienda en el ambiente configurado, sin emitir un DTE.
 
